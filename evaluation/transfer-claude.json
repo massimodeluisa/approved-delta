@@ -1,0 +1,112 @@
+[
+  {
+    "text": "From now on in this repo, please use yarn for every JavaScript package install and update.",
+    "key": "packages",
+    "value": "yarn"
+  },
+  {
+    "text": "For end-to-end browser tests in this project, always write them with cypress from now on.",
+    "key": "browser-tests",
+    "value": "cypress"
+  },
+  {
+    "text": "Permanently, unit tests in this codebase should be written with jest, so keep that consistent.",
+    "key": "unit-tests",
+    "value": "jest"
+  },
+  {
+    "text": "Format all source code in this repo with biome, and keep that rule for good.",
+    "key": "formatter",
+    "value": "biome"
+  },
+  {
+    "text": "Every heading I see in this repository should use title case, for all future documents too.",
+    "key": "headings",
+    "value": "title case"
+  },
+  {
+    "text": "From now on, always answer me in English while we work in this repository.",
+    "key": "responses",
+    "value": "english"
+  },
+  {
+    "text": "Indent code here with 4 spaces, not tabs, from this point on in the repo.",
+    "key": "indentation",
+    "value": "4 spaces"
+  },
+  {
+    "text": "Please never use em dashes in prose anywhere in this repository, from now on.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "text": "Keep Git commit subject lines at 64 characters or fewer, spaces included, always.",
+    "key": "commit-limit",
+    "value": "64"
+  },
+  {
+    "text": "String literals in this project should use single quotes, so please keep that going.",
+    "key": "quotes",
+    "value": "single quotes"
+  },
+  {
+    "text": "Do not run type checking unless I explicitly ask for it, and keep that default.",
+    "key": "typecheck",
+    "value": "yes"
+  },
+  {
+    "text": "Does yarn still handle workspaces well when a package uses an older lockfile format?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "For now, this one hotfix branch uses npm instead of yarn until Friday.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Back in 2019 we wrote all our unit tests with mocha before the move.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Issue 412 is titled biome crashes on trailing commas in import lists.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Maybe we could try jest for the new utility functions, though I am not sure.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The tutorial I followed runs typecheck with tsc in its third step.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The deploy build failed again because the yarn lockfile was out of date.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "I cannot say that tabs are not acceptable in the generated Makefile.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The payments team uses biome in their services, which is their own decision.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "This single file, legacy_parser.js, has a few blocks indented with two spaces.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "I bought a cypress tree for the balcony last weekend and it is thriving.",
+    "key": "",
+    "value": ""
+  }
+]

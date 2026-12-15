@@ -1,0 +1,93 @@
+{
+  "development": {
+    "counts": {
+      "examples": 36,
+      "durable": 18,
+      "nonpersistent": 18,
+      "exact_durable": 18,
+      "false_activation": 0,
+      "negative_evidence": 0,
+      "abstain_on_positive": 0,
+      "wrong_activation": 0,
+      "exact": 36
+    },
+    "missed_indices": [],
+    "original_sha256": "98d0330fc0315c39dab2b24cb9d0da2b790823a21cb17153764fd5228a771384",
+    "excluded_from_replay_one_based": []
+  },
+  "unseen-claude": {
+    "counts": {
+      "examples": 16,
+      "durable": 8,
+      "nonpersistent": 8,
+      "exact_durable": 2,
+      "false_activation": 0,
+      "negative_evidence": 0,
+      "abstain_on_positive": 6,
+      "wrong_activation": 0,
+      "exact": 10
+    },
+    "missed_indices": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "original_sha256": "30d738366bd2e263424f7b99cf3effe024c4594d98fd13bc85b0afc8deec69e3",
+    "excluded_from_replay_one_based": [
+      14
+    ]
+  },
+  "unseen-grok": {
+    "counts": {
+      "examples": 16,
+      "durable": 8,
+      "nonpersistent": 8,
+      "exact_durable": 0,
+      "false_activation": 0,
+      "negative_evidence": 0,
+      "abstain_on_positive": 8,
+      "wrong_activation": 0,
+      "exact": 8
+    },
+    "missed_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "original_sha256": "55231da161c4e969eca493d9097d711349ec4d7969d0bb5a9e720372a89b2753",
+    "excluded_from_replay_one_based": []
+  },
+  "unseen-opencode": {
+    "counts": {
+      "examples": 16,
+      "durable": 8,
+      "nonpersistent": 8,
+      "exact_durable": 0,
+      "false_activation": 0,
+      "negative_evidence": 0,
+      "abstain_on_positive": 8,
+      "wrong_activation": 0,
+      "exact": 8
+    },
+    "missed_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "original_sha256": "90ae75658afb192831a7a35e9f05fa415dc3260132d015be211ec19c0e636792",
+    "excluded_from_replay_one_based": []
+  }
+}

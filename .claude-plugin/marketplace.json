@@ -1,0 +1,13 @@
+{
+  "name": "approved-delta",
+  "owner": { "name": "Approved Delta contributors" },
+  "metadata": { "description": "A setup and troubleshooting skill for Approved Delta project memory." },
+  "plugins": [
+    {
+      "name": "approved-delta",
+      "source": "./",
+      "description": "Install Approved Delta, connect an agent to project decisions and inspect or undo a change.",
+      "category": "productivity"
+    }
+  ]
+}

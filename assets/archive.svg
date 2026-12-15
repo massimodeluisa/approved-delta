@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="645" viewBox="0 0 1200 645" role="img" aria-labelledby="t d" font-family="'Helvetica Neue', Arial, sans-serif">
+<title id="t">Undo restores the earlier project name</title>
+<desc id="d">Claude Code sets the name to Sandpiper. OpenCode changes it to Nightjar. Undo restores Sandpiper. The outlined cards show the current value after each step. The log keeps all three receipts.</desc>
+<defs>
+<g id="col">
+<rect y="214" width="336" height="96" fill="#FFFFFF" stroke="#b68370" stroke-width="2"/>
+<rect y="332" width="336" height="208" fill="#EFEFEF" stroke="#C4C4C4"/>
+<text x="20" y="248" font-size="24" fill="#6B6B6B">Current codename</text>
+<text x="20" y="364" font-size="24" fill="#6B6B6B">Receipts, oldest first</text>
+</g>
+<rect id="rc" x="12" width="312" height="44" fill="#FFFFFF"/>
+<path id="ra" d="M166 0H184M179 -4L185 0L179 4" fill="none" stroke="#8A8A8A" stroke-width="1.5"/>
+</defs>
+<rect width="1200" height="645" fill="#FAFAFA"/>
+<rect x="0.5" y="0.5" width="1199" height="644" fill="none" stroke="#dddddd"/>
+<text x="60" y="72" font-size="37" font-weight="500" fill="#222222">Undo restores the earlier project name</text>
+<text x="60" y="114" font-size="27" fill="#666666">Each column shows what Approved Delta stored after one change.</text>
+<path d="M402 262H424M417 256L425 262L417 268M774 262H796M789 256L797 262L789 268" fill="none" stroke="#b68370" stroke-width="1.5"/>
+<path d="M402 436H424M417 430L425 436L417 442M774 436H796M789 430L797 436L789 442" fill="none" stroke="#8A8A8A" stroke-width="1.5"/>
+<g transform="translate(60 0)">
+<use href="#col" xlink:href="#col"/>
+<text x="0" y="160" font-size="24" fill="#6B6B6B">1. Set the name</text>
+<text x="0" y="196" font-size="30" fill="#202020">Claude Code</text>
+<text x="20" y="290" font-size="30" font-weight="500" fill="#202020">Sandpiper</text>
+<use href="#rc" xlink:href="#rc" y="380" stroke="#6B6B6B" stroke-width="1.5"/>
+<use href="#ra" xlink:href="#ra" y="402"/>
+<text y="410" font-size="24" fill="#4A4A4A"><tspan x="24" fill="#6B6B6B">1</tspan><tspan x="49">unset</tspan><tspan x="194" fill="#202020">Sandpiper</tspan></text>
+</g>
+<g transform="translate(432 0)">
+<use href="#col" xlink:href="#col"/>
+<text x="0" y="160" font-size="24" fill="#6B6B6B">2. Rename</text>
+<text x="0" y="196" font-size="30" fill="#202020">OpenCode</text>
+<text x="20" y="290" font-size="30" font-weight="500" fill="#202020">Nightjar</text>
+<use href="#rc" xlink:href="#rc" y="380" stroke="#C8C8C8"/>
+<use href="#ra" xlink:href="#ra" y="402"/>
+<text y="410" font-size="24" fill="#4A4A4A"><tspan x="24" fill="#6B6B6B">1</tspan><tspan x="49">unset</tspan><tspan x="194" fill="#202020">Sandpiper</tspan></text>
+<use href="#rc" xlink:href="#rc" y="432" stroke="#6B6B6B" stroke-width="1.5"/>
+<use href="#ra" xlink:href="#ra" y="454"/>
+<text y="462" font-size="24" fill="#4A4A4A"><tspan x="24" fill="#6B6B6B">2</tspan><tspan x="49">Sandpiper</tspan><tspan x="194" fill="#202020">Nightjar</tspan></text>
+</g>
+<g transform="translate(804 0)">
+<use href="#col" xlink:href="#col"/>
+<text x="0" y="160" font-size="24" fill="#6B6B6B">3. Restore</text>
+<text x="0" y="196" font-size="30" fill="#202020">Local undo</text>
+<text x="20" y="290" font-size="30" font-weight="500" fill="#202020">Sandpiper</text>
+<use href="#rc" xlink:href="#rc" y="380" stroke="#C8C8C8"/>
+<use href="#ra" xlink:href="#ra" y="402"/>
+<text y="410" font-size="24" fill="#4A4A4A"><tspan x="24" fill="#6B6B6B">1</tspan><tspan x="49">unset</tspan><tspan x="194" fill="#202020">Sandpiper</tspan></text>
+<use href="#rc" xlink:href="#rc" y="432" stroke="#C8C8C8"/>
+<use href="#ra" xlink:href="#ra" y="454"/>
+<text y="462" font-size="24" fill="#4A4A4A"><tspan x="24" fill="#6B6B6B">2</tspan><tspan x="49">Sandpiper</tspan><tspan x="194" fill="#202020">Nightjar</tspan></text>
+<use href="#rc" xlink:href="#rc" y="484" stroke="#6B6B6B" stroke-width="1.5"/>
+<use href="#ra" xlink:href="#ra" y="506"/>
+<text y="514" font-size="24" fill="#4A4A4A"><tspan x="24" fill="#6B6B6B">3</tspan><tspan x="49">Nightjar</tspan><tspan x="194" fill="#202020">Sandpiper</tspan></text>
+</g>
+<path d="M60 565H1140" stroke="#222222"/>
+<text x="60" y="611" font-family="Menlo,monospace" font-size="27" fill="#222222">FIG A</text>
+<text x="170" y="611" font-size="27" fill="#444444">The receipts keep both names, even after undo.</text>
+</svg>

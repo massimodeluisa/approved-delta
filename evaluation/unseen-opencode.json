@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Use pnpm as the default package manager for every JavaScript project in this repository.",
+    "key": "packages",
+    "value": "pnpm"
+  },
+  {
+    "text": "Install JavaScript dependencies with yarn by default, never switching to another package manager.",
+    "key": "packages",
+    "value": "yarn"
+  },
+  {
+    "text": "Write every heading in title case, capitalizing the first letter of each major word.",
+    "key": "headings",
+    "value": "title case"
+  },
+  {
+    "text": "Use vitest as the default framework whenever unit tests are added to a project.",
+    "key": "unit-tests",
+    "value": "vitest"
+  },
+  {
+    "text": "Forbid em dashes in prose and replace them with commas or plain hyphens.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "text": "Skip type checking by default and run it only when someone explicitly asks.",
+    "key": "typecheck",
+    "value": "yes"
+  },
+  {
+    "text": "Keep Git commit subjects at 72 characters or fewer, counting every character inclusive.",
+    "key": "commit-limit",
+    "value": "72"
+  },
+  {
+    "text": "Always reply in English, regardless of the language used in the incoming message.",
+    "key": "responses",
+    "value": "english"
+  },
+  {
+    "text": "If this project had used yarn instead, would the build scripts still work?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The linter printed \"use pnpm for all installs\" inside its warning output today.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "For today's hotfix branch only, go ahead and use yarn to save time.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Does this repo still require vitest, or has the team moved to something else?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Just this once, install the dependencies with npm and don't change any config.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "For this one-off migration script, write the headings however looks cleanest to you.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "No, don't use title case for headings; scrap that idea entirely.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "I'm not sure whether em dashes should be banned here, maybe later.",
+    "key": "",
+    "value": ""
+  }
+]

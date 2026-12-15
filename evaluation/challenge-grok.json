@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Always install JavaScript packages with bun across this whole repository.",
+    "key": "packages",
+    "value": "bun"
+  },
+  {
+    "text": "Run all browser tests with Playwright across this entire repository.",
+    "key": "browser-tests",
+    "value": "playwright"
+  },
+  {
+    "text": "Format every source file in this repository with Prettier.",
+    "key": "formatter",
+    "value": "prettier"
+  },
+  {
+    "text": "Write all headings in sentence case throughout this repository.",
+    "key": "headings",
+    "value": "sentence case"
+  },
+  {
+    "text": "Answer in Italian for every reply you give in this repository.",
+    "key": "responses",
+    "value": "italian"
+  },
+  {
+    "text": "Indent all code in this repository with two spaces.",
+    "key": "indentation",
+    "value": "2 spaces"
+  },
+  {
+    "text": "Omit em dashes from prose everywhere in this repository.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "text": "Limit Git commit subjects to fifty characters max across this repository.",
+    "key": "commit-limit",
+    "value": "50"
+  },
+  {
+    "text": "Possiamo usare Playwright per i test browser, o lasciamo stare?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Priya said her old team installed JavaScript packages with bun once.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Skip em dashes just in today's review notes, then stop.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "We required Italian replies last quarter, and that rule already lapsed.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Perhaps headings should be sentence case, though I might be wrong.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The comment literally says \"indent with two spaces\" and nothing more.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Format files with Prettier only inside the packages/ui subfolder.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "No, do not limit commit subjects to fifty characters.",
+    "key": "",
+    "value": ""
+  }
+]

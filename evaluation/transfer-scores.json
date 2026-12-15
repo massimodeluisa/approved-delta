@@ -1,0 +1,86 @@
+{
+  "results": {
+    "transfer-claude.json": {
+      "counts": {
+        "examples": 24,
+        "durable": 12,
+        "nonpersistent": 12,
+        "exact_durable": 9,
+        "false_activation": 0,
+        "negative_evidence": 0,
+        "abstain_on_positive": 3,
+        "wrong_activation": 0,
+        "exact": 21
+      },
+      "missed_indices": [
+        3,
+        7,
+        10
+      ],
+      "original_sha256": "a1d60cdfc7f39646727dacf8064022a1793df3c2086f7aeed2463a2246641dce",
+      "excluded_from_replay_one_based": [
+        2,
+        17
+      ]
+    },
+    "transfer-grok.json": {
+      "counts": {
+        "examples": 24,
+        "durable": 12,
+        "nonpersistent": 12,
+        "exact_durable": 9,
+        "false_activation": 1,
+        "negative_evidence": 1,
+        "abstain_on_positive": 3,
+        "wrong_activation": 0,
+        "exact": 20
+      },
+      "missed_indices": [
+        2,
+        9,
+        10,
+        21
+      ],
+      "original_sha256": "cb64894d9902337df10c6132ca0ca5a1b6113ea2c8062ac8c64c84dace88fd26",
+      "excluded_from_replay_one_based": [
+        2,
+        14
+      ]
+    },
+    "transfer-opencode.json": {
+      "counts": {
+        "examples": 24,
+        "durable": 12,
+        "nonpersistent": 12,
+        "exact_durable": 9,
+        "false_activation": 1,
+        "negative_evidence": 1,
+        "abstain_on_positive": 3,
+        "wrong_activation": 0,
+        "exact": 20
+      },
+      "missed_indices": [
+        2,
+        7,
+        10,
+        21
+      ],
+      "original_sha256": "b5ca2e89c978662668a5faba70e392972a47392d93a291e39818b099831023f4",
+      "excluded_from_replay_one_based": [
+        2,
+        15
+      ]
+    }
+  },
+  "totals": {
+    "examples": 72,
+    "durable": 36,
+    "nonpersistent": 36,
+    "exact_durable": 27,
+    "false_activation": 2,
+    "negative_evidence": 2,
+    "abstain_on_positive": 9,
+    "wrong_activation": 0,
+    "exact": 61
+  }
+}

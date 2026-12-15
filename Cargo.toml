@@ -1,0 +1,41 @@
+[package]
+name = "approved-delta"
+version = "0.3.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Keep project decisions across agents with local storage, optional sync and undo."
+license = "MIT"
+repository = "https://github.com/massimodeluisa/approved-delta"
+publish = false
+default-run = "approved-delta"
+
+[dependencies]
+anyhow = "1.0"
+blake2 = "0.10"
+rustix = { version = "1", features = ["process", "fs"] }
+wait-timeout = "0.2"
+unicode-normalization = "0.1"
+ruzstd = "0.9.1"
+jiff = { version = "1.1", default-features = false, features = ["std", "tz-system", "tzdb-zoneinfo"] }
+clap = { version = "4.5", features = ["derive"] }
+regex = "1"
+rusqlite = { version = "0.44", default-features = false, features = ["bundled", "hooks"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+tempfile = "3"
+ureq = { version = "3.6", default-features = false, features = ["native-tls-no-default"] }
+
+[profile.release]
+strip = "symbols"
+lto = "thin"
+codegen-units = 1
+overflow-checks = true
+
+[profile.release-assertions]
+inherits = "release"
+debug-assertions = true
+overflow-checks = true
+
+[lints.rust]
+unsafe_code = "forbid"

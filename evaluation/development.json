@@ -1,0 +1,218 @@
+[
+  {
+    "source": "claude",
+    "text": "Per favore usa sempre pnpm per installare pacchetti e eseguire script.",
+    "key": "packages",
+    "value": "pnpm"
+  },
+  {
+    "source": "claude",
+    "text": "We standardized on bun for package management, so never run npm or yarn here.",
+    "key": "packages",
+    "value": "bun"
+  },
+  {
+    "source": "claude",
+    "text": "Use sentence case for all headings in the docs, never title case.",
+    "key": "headings",
+    "value": "sentence case"
+  },
+  {
+    "source": "claude",
+    "text": "Never run type checks here unless I explicitly request them in the message.",
+    "key": "typecheck",
+    "value": "yes"
+  },
+  {
+    "source": "claude",
+    "text": "Avoid em dashes in prose, so use commas or periods instead.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "source": "claude",
+    "text": "Keep commit subject lines at most 60 characters long, always, for this project.",
+    "key": "commit-limit",
+    "value": "60"
+  },
+  {
+    "source": "claude",
+    "text": "Should we switch this repo from npm to pnpm someday, or is that overkill?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "claude",
+    "text": "The changelog example reads: 'Use bun for installs' from an old blog post.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "claude",
+    "text": "Next, let's talk about how the database migrations are versioned and rolled back.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "claude",
+    "text": "Just this once, run the type checker on this branch before the release tag.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "claude",
+    "text": "Honestly, headings in title case might read better for the landing page, not sure.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "claude",
+    "text": "Per oggi lasciamo perdere i messaggi di commit, ne parliamo domani.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "grok",
+    "text": "Please use pnpm for every JavaScript package in this project.",
+    "key": "packages",
+    "value": "pnpm"
+  },
+  {
+    "source": "grok",
+    "text": "Should we switch this repo over to pnpm next sprint?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "grok",
+    "text": "From now on we install and run packages with bun.",
+    "key": "packages",
+    "value": "bun"
+  },
+  {
+    "source": "grok",
+    "text": "For example, see the subject 'fix: handle empty cache key'.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "grok",
+    "text": "Headings in this repository should always use sentence case.",
+    "key": "headings",
+    "value": "sentence case"
+  },
+  {
+    "source": "grok",
+    "text": "Luca pasted \"avoid em dashes in prose\" from an old thread.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "grok",
+    "text": "Never run type checks unless I explicitly request them.",
+    "key": "typecheck",
+    "value": "yes"
+  },
+  {
+    "source": "grok",
+    "text": "Anyway, enough about bun, let's look at the failing tests.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "grok",
+    "text": "In all prose, avoid em dashes and use commas or periods.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "source": "grok",
+    "text": "I'm not sure sentence case headings always look right here.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "grok",
+    "text": "Keep every commit subject to at most 60 characters.",
+    "key": "commit-limit",
+    "value": "60"
+  },
+  {
+    "source": "grok",
+    "text": "Only for this pull request, skip the type check.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "opencode",
+    "text": "For this repo always use pnpm for installing and running package scripts.",
+    "key": "packages",
+    "value": "pnpm"
+  },
+  {
+    "source": "opencode",
+    "text": "We standardised on bun here so use it for every install and script.",
+    "key": "packages",
+    "value": "bun"
+  },
+  {
+    "source": "opencode",
+    "text": "Use sentence case for all headings across docs and UI copy.",
+    "key": "headings",
+    "value": "sentence case"
+  },
+  {
+    "source": "opencode",
+    "text": "Don't run type checks unless I explicitly ask you to.",
+    "key": "typecheck",
+    "value": "yes"
+  },
+  {
+    "source": "opencode",
+    "text": "Avoid em dashes in prose; use commas or parentheses instead.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "source": "opencode",
+    "text": "Keep commit subjects at 60 characters or fewer, always.",
+    "key": "commit-limit",
+    "value": "60"
+  },
+  {
+    "source": "opencode",
+    "text": "Did we switch this project to pnpm or are we still on npm?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "opencode",
+    "text": "The old README says to run pnpm install before starting, right?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "opencode",
+    "text": "For example, a heading like Getting Started uses sentence case.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "opencode",
+    "text": "I temporarily used bun yesterday because pnpm was failing.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "opencode",
+    "text": "Someone told me em dashes are banned in all our documentation.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "source": "opencode",
+    "text": "Let's talk about the release schedule for next week instead.",
+    "key": "",
+    "value": ""
+  }
+]

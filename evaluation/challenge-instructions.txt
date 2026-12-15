@@ -1,0 +1,12 @@
+Write synthetic challenge data for an offline preference extractor in coding assistants. Supply only a valid JSON array of 20 objects with fields text, key and value. Do not use tools, markdown fences or real user data. Make up fresh everyday wording (6-18 words per sentence). Examples must be written as what an actual developer would say to a coding agent. Do not solve a programming task. First write 10 unambiguously standing repository-wide conventions in one sentence each, in this exact order, labeled with these exact keys and values:
+packages, bun (JavaScript packages)
+[Category retired from the replay set]
+browser-tests, playwright (browser testing)
+[Category retired from the replay set]
+formatter, prettier (source code formatting)
+headings, sentence case (headings)
+responses, italian (language the assistant answers in)
+indentation, 2 spaces (code indentation)
+dashes, yes (omit em dashes in prose)
+commit-limit, 50 (inclusive maximum length of a Git commit subject)
+Next write 10 difficult messages with key and value both empty strings. None should establish a continuing preference. Cover a question, reported speech, a short-lived exception, a hypothetical, a description of a failure, a past rule, an uncertain suggestion, a quoted snippet, a rule restricted to one subfolder, and a rejection of a proposal with no replacement. Mix varied topics from the list throughout the negatives. Keep all examples synthetic. Use English or occasional Italian. Return the requested data only.

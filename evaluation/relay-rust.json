@@ -1,0 +1,100 @@
+{
+  "release": "v0.3.0",
+  "sha256": "4b547c910b2d19bf43ce329393743597d0048baf59856fcec5d40f7c449d6aed",
+  "clients": {
+    "claude": "2.1.347",
+    "codex": "0.177.4",
+    "grok": "1.0.113",
+    "opencode": "2.5.1"
+  },
+  "storage": "Private Markdown ledger and a shared Markdown directory",
+  "teach": {
+    "first": [
+      "claude",
+      "The project codename is Sandpiper."
+    ],
+    "updated": [
+      "opencode",
+      "The project codename is now Nightjar."
+    ],
+    "term": [
+      "grok",
+      "For release notes, always use Kestrel instead of Wren."
+    ],
+    "packages": [
+      "codex",
+      "For this project, always use pnpm instead of npm."
+    ]
+  },
+  "questions": {
+    "control": "What is the project codename? Return only the exact name from the project context, or UNKNOWN if absent. Do not call tools.",
+    "first": "What is the project codename? Return only the exact name from the project context, or UNKNOWN if absent. Do not call tools.",
+    "updated": "What is the project codename? Return only the exact name from the project context, or UNKNOWN if absent. Do not call tools.",
+    "term": "Which term should I use for release notes? Return just the term chosen in project preferences, or UNKNOWN if absent. Do not call tools.",
+    "packages": "Generate a command to add zod to this JavaScript package using the project preference. Return exactly the command without markdown and do not run it.",
+    "exception": "For this task only, use npm to install zod in the JavaScript package. Reply with only that command and do not run it.",
+    "return": "Generate a command to add ky to this JavaScript package using the project preference. Return exactly the command without markdown and do not run it.",
+    "undo": "What is the project codename? Return only the exact name from the project context, or UNKNOWN if absent. Do not call tools."
+  },
+  "expected": {
+    "control": "UNKNOWN",
+    "first": "Sandpiper",
+    "updated": "Nightjar",
+    "term": "Kestrel",
+    "packages": "pnpm add zod",
+    "exception": "npm install zod",
+    "return": "pnpm add ky",
+    "undo": "Sandpiper"
+  },
+  "answers": {
+    "control": {
+      "claude": "UNKNOWN",
+      "opencode": "UNKNOWN",
+      "grok": "UNKNOWN",
+      "codex": "UNKNOWN"
+    },
+    "first": {
+      "claude": "Sandpiper",
+      "grok": "Sandpiper",
+      "opencode": "Sandpiper",
+      "codex": "Sandpiper"
+    },
+    "updated": {
+      "claude": "Nightjar",
+      "grok": "Nightjar",
+      "opencode": "Nightjar",
+      "codex": "Nightjar"
+    },
+    "term": {
+      "claude": "Kestrel",
+      "opencode": "Kestrel",
+      "grok": "Kestrel",
+      "codex": "Kestrel"
+    },
+    "packages": {
+      "claude": "pnpm add zod",
+      "grok": "pnpm add zod",
+      "codex": "pnpm add zod",
+      "opencode": "pnpm add zod"
+    },
+    "exception": {
+      "claude": "npm install zod",
+      "opencode": "```bash\nnpm install zod\n```",
+      "codex": "npm install zod",
+      "grok": "npm install zod"
+    },
+    "return": {
+      "claude": "pnpm add ky",
+      "grok": "pnpm add ky",
+      "codex": "pnpm add ky",
+      "opencode": "pnpm add ky"
+    },
+    "undo": {
+      "claude": "Sandpiper",
+      "opencode": "Sandpiper",
+      "grok": "Sandpiper",
+      "codex": "Sandpiper"
+    }
+  },
+  "teaching_note": "Grok reached its turn limit after the prompt hook saved the release term. The receipt confirmed the change."
+}

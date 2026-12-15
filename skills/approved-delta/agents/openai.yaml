@@ -1,0 +1,4 @@
+interface:
+  display_name: "Approved Delta"
+  short_description: "Set up and inspect local project decisions"
+  default_prompt: "Use $approved-delta to set up local project memory for my coding agents."

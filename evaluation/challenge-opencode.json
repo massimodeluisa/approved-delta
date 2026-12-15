@@ -1,0 +1,87 @@
+[
+  {
+    "text": "Always install JavaScript packages with bun in this repo, never npm or yarn.",
+    "key": "packages",
+    "value": "bun"
+  },
+  {
+    "text": "Write our browser tests with playwright whenever you add end-to-end coverage.",
+    "key": "browser-tests",
+    "value": "playwright"
+  },
+  {
+    "text": "Run prettier on every source file before you consider the work finished.",
+    "key": "formatter",
+    "value": "prettier"
+  },
+  {
+    "text": "Write all headings in sentence case across the docs you touch.",
+    "key": "headings",
+    "value": "sentence case"
+  },
+  {
+    "text": "Answer me in italian, that is the language I want in this repo.",
+    "key": "responses",
+    "value": "italian"
+  },
+  {
+    "text": "Indent code with 2 spaces everywhere in this repository, no tabs.",
+    "key": "indentation",
+    "value": "2 spaces"
+  },
+  {
+    "text": "Omit em dashes from prose, we do not want them in our writing.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "text": "Keep every Git commit subject at 50 characters or fewer, counting everything.",
+    "key": "commit-limit",
+    "value": "50"
+  },
+  {
+    "text": "Does prettier run automatically on save in this setup, or do I trigger it myself?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The last contractor kept saying we should use yarn for everything, which explains the lockfile mess.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "For this hotfix only, skip the formatter so the diff stays small and readable.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "If we ever moved to a monorepo, would bun still be the right choice for installs?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The browser tests failed again last night because playwright could not find chromium.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "We used to require 4 spaces of indentation before the rewrite, but that is gone now.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The readme still says 'commit subjects under 72 characters', which I think is outdated.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Inside the legacy scripts folder only, keep the old 4-space indentation so diffs stay clean.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "No, I do not want to switch to pnpm, just drop that idea for now.",
+    "key": "",
+    "value": ""
+  }
+]

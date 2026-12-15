@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" fill="none" role="img" aria-labelledby="mark">
+  <title id="mark">Approved Delta</title>
+  <path fill="#fafafa" d="M0 0H144V144H0Z"/>
+  <path d="M18 109L72 19L126 109H18Z" stroke="#242424" stroke-width="7"/>
+  <path d="M48 75L68 95L122 39" stroke="#b68370" stroke-width="9" stroke-linecap="square"/>
+</svg>

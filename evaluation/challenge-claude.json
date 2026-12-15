@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Please keep using bun for every JavaScript package install and removal in this repository.",
+    "key": "packages",
+    "value": "bun"
+  },
+  {
+    "text": "For any browser tests, we always write them with Playwright, never Cypress or Selenium.",
+    "key": "browser-tests",
+    "value": "playwright"
+  },
+  {
+    "text": "All source files in this repository should be formatted with Prettier before you finish.",
+    "key": "formatter",
+    "value": "prettier"
+  },
+  {
+    "text": "Headings in our docs and comments should use sentence case, never Title Case.",
+    "key": "headings",
+    "value": "sentence case"
+  },
+  {
+    "text": "Please answer me in Italian from now on, even when the code is in English.",
+    "key": "responses",
+    "value": "italian"
+  },
+  {
+    "text": "Use two spaces for indentation in every file we touch, no tabs at all.",
+    "key": "indentation",
+    "value": "2 spaces"
+  },
+  {
+    "text": "Please don't put em dashes in any prose you write for the README or docs.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "text": "Keep every Git commit subject line at 50 characters or fewer, including the last one.",
+    "key": "commit-limit",
+    "value": "50"
+  },
+  {
+    "text": "Should we switch this repo to pnpm instead of bun, or is that a bad idea?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "A coworker mentioned tests here run with jest, though I haven't checked yet.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Just for today's hotfix, skip Prettier and commit whatever you have now.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The Playwright run crashed again on CI, so the browser tests are flaky today.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "We used to require two-space indents, but the old style guide was dropped last spring.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Maybe we could try writing the headings in Title Case, not sure yet.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The linter comment said 'always use tabs for indentation' but that looks outdated to me.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "That proposal to add Playwright is rejected, and no alternative needed right now.",
+    "key": "",
+    "value": ""
+  }
+]

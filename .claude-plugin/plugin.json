@@ -1,0 +1,8 @@
+{
+  "name": "approved-delta",
+  "version": "0.3.0",
+  "author": { "name": "Approved Delta contributors" },
+  "description": "Install and troubleshoot the local Approved Delta decision ledger.",
+  "repository": "https://github.com/massimodeluisa/approved-delta",
+  "license": "MIT"
+}

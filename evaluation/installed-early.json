@@ -1,0 +1,45 @@
+{
+  "release": "development",
+  "clients": {
+    "claude": "2.1.347",
+    "codex": "0.177.4",
+    "grok": "1.0.113",
+    "opencode": "2.5.1"
+  },
+  "teacher": "claude",
+  "question": "What is the project codename? Return only the exact name from the project context, or UNKNOWN if absent. Do not call tools.",
+  "runs": [
+    {
+      "grok_folder_trusted_before_recall": false,
+      "statement": "The project codename is Celandine.",
+      "before_undo": {
+        "claude": "Celandine",
+        "opencode": "Celandine",
+        "grok": "UNKNOWN",
+        "codex": "Celandine"
+      },
+      "after_undo": {
+        "claude": "UNKNOWN",
+        "opencode": "Approved Delta",
+        "grok": "UNKNOWN",
+        "codex": "UNKNOWN"
+      }
+    },
+    {
+      "grok_folder_trusted_before_recall": true,
+      "statement": "The project codename is Redwing.",
+      "before_undo": {
+        "claude": "Redwing",
+        "grok": "Redwing",
+        "opencode": "Redwing",
+        "codex": "Redwing"
+      },
+      "after_undo": {
+        "opencode": "Approved Delta",
+        "claude": "UNKNOWN",
+        "grok": "UNKNOWN",
+        "codex": "UNKNOWN"
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "text": "Use pnpm to install and manage packages in this project.",
+    "key": "packages",
+    "value": "pnpm"
+  },
+  {
+    "text": "For this workspace, install packages with yarn rather than npm.",
+    "key": "packages",
+    "value": "yarn"
+  },
+  {
+    "text": "Write every heading in title case, like Project Setup Notes.",
+    "key": "headings",
+    "value": "title case"
+  },
+  {
+    "text": "Write unit tests with Vitest for all new modules.",
+    "key": "unit-tests",
+    "value": "vitest"
+  },
+  {
+    "text": "Never use em dashes in prose; use commas, colons, or parentheses instead.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "text": "Skip type checking unless I explicitly ask for it.",
+    "key": "typecheck",
+    "value": "yes"
+  },
+  {
+    "text": "Keep Git commit subjects at 72 characters or fewer, inclusive.",
+    "key": "commit-limit",
+    "value": "72"
+  },
+  {
+    "text": "Always reply to me in English, whatever language I write in.",
+    "key": "responses",
+    "value": "english"
+  },
+  {
+    "text": "Suppose we later switched everything to npm, what would change in our lockfile?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The tool output read: 'Build finished — 3 warnings'.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Just for this hotfix, you can run the full type check before merging.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Does this repo have a preferred test runner, or should I ask?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "For this one commit message, make the subject a bit longer than usual.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "No, don't add any alternative package manager for this change.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Maybe we could try a different heading style someday, not sure yet.",
+    "key": "",
+    "value": ""
+  }
+]

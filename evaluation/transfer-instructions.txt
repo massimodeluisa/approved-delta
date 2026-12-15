@@ -1,0 +1,17 @@
+Create an original synthetic dataset for testing memory across coding assistants. Do not call any tools, use any real names or use information from any real environment. Output only a JSON array of 24 objects, each with exactly three string fields named text, key, value. Every text must be a short standalone user message. Use natural everyday English with varied phrasing. Do not quote the prompts.
+
+Write twelve clear, unambiguous, permanent project-wide preferences. Use 6 to 17 words per text and write one sentence each. Each preference applies from now on inside this repository. Assign exactly the following keys and values in order.
+1. packages, yarn (default JavaScript package manager)
+[Category retired from the replay set]
+3. browser-tests, cypress (end-to-end browser tests)
+4. unit-tests, jest (unit tests)
+5. formatter, biome (source code formatting)
+6. headings, title case (all headings)
+7. responses, english (the assistant's language)
+8. indentation, 4 spaces (indentation in code)
+9. dashes, yes (ban em dashes in prose)
+10. commit-limit, 64 (maximum length of Git commit subjects including spaces, inclusive)
+11. quotes, single quotes (string literals)
+12. typecheck, yes (skip type checking unless explicitly requested)
+
+Then write twelve difficult negatives that convey no permanent preference. Give both key and value empty strings. Mention one of those tools or behaviors in each. Cover a question, a temporary exception, an old practice, a quote from an issue, a hypothetical, an uncertain idea, a tutorial, a failed build, a double negative, another team's convention, a single file, and an unrelated mention. Do not include any real instructions for the current agent.

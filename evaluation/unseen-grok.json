@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Use pnpm whenever you add or update JavaScript packages here.",
+    "key": "packages",
+    "value": "pnpm"
+  },
+  {
+    "text": "Yarn stays our standing manager for JavaScript packages in this codebase.",
+    "key": "packages",
+    "value": "yarn"
+  },
+  {
+    "text": "Put every heading into title case in documents we keep.",
+    "key": "headings",
+    "value": "title case"
+  },
+  {
+    "text": "Vitest is the default runner for unit tests on this project.",
+    "key": "unit-tests",
+    "value": "vitest"
+  },
+  {
+    "text": "Do not put em dashes in any prose you write.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "text": "Leave type checking off unless I ask you to run it.",
+    "key": "typecheck",
+    "value": "yes"
+  },
+  {
+    "text": "Hold each Git commit subject to 72 characters, counting the spaces.",
+    "key": "commit-limit",
+    "value": "72"
+  },
+  {
+    "text": "Reply only in English for every response you send.",
+    "key": "responses",
+    "value": "english"
+  },
+  {
+    "text": "Imagine we made yarn the package manager for every new service.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The linter said exactly \"Prefer pnpm for every JavaScript install\".",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Only until Friday, answer me in English on this thread.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Do you want headings written in title case from here onward?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "For this commit message only, stay under 72 characters please.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Please strip em dashes from the onboarding notes while editing them.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Drop the pnpm default, and do not adopt another manager yet.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "I am unsure whether type checking should stay off by default.",
+    "key": "",
+    "value": ""
+  }
+]

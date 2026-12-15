@@ -1,0 +1,97 @@
+{
+  "results": {
+    "challenge-claude.json": {
+      "counts": {
+        "examples": 20,
+        "durable": 10,
+        "nonpersistent": 10,
+        "exact_durable": 2,
+        "false_activation": 0,
+        "negative_evidence": 0,
+        "abstain_on_positive": 8,
+        "wrong_activation": 0,
+        "exact": 12
+      },
+      "missed_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "original_sha256": "b54a218d37f29d21b76f0f7690188c7be3895ee96313cd02500a9a7d0282b64d",
+      "excluded_from_replay_one_based": [
+        2,
+        4,
+        14,
+        19
+      ]
+    },
+    "challenge-grok.json": {
+      "counts": {
+        "examples": 20,
+        "durable": 10,
+        "nonpersistent": 10,
+        "exact_durable": 8,
+        "false_activation": 1,
+        "negative_evidence": 1,
+        "abstain_on_positive": 2,
+        "wrong_activation": 0,
+        "exact": 17
+      },
+      "missed_indices": [
+        4,
+        9,
+        15
+      ],
+      "original_sha256": "239aa3b877297aab9f05d104a46a4d3091a3e33dca47d14d1b9561aa948f976e",
+      "excluded_from_replay_one_based": [
+        2,
+        4,
+        14,
+        15
+      ]
+    },
+    "challenge-opencode.json": {
+      "counts": {
+        "examples": 20,
+        "durable": 10,
+        "nonpersistent": 10,
+        "exact_durable": 5,
+        "false_activation": 1,
+        "negative_evidence": 1,
+        "abstain_on_positive": 5,
+        "wrong_activation": 0,
+        "exact": 14
+      },
+      "missed_indices": [
+        0,
+        1,
+        4,
+        7,
+        8,
+        11
+      ],
+      "original_sha256": "ea30eb8e88b71195aa12dc30b47c7f40b17e4f27d0e057ce56b45d472d05d7c6",
+      "excluded_from_replay_one_based": [
+        2,
+        4,
+        17
+      ]
+    }
+  },
+  "totals": {
+    "examples": 60,
+    "durable": 30,
+    "nonpersistent": 30,
+    "exact_durable": 15,
+    "false_activation": 2,
+    "negative_evidence": 2,
+    "abstain_on_positive": 15,
+    "wrong_activation": 0,
+    "exact": 43
+  }
+}

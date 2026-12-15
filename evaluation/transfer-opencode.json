@@ -1,0 +1,112 @@
+[
+  {
+    "text": "Please use yarn as our default JavaScript package manager from now on.",
+    "key": "packages",
+    "value": "yarn"
+  },
+  {
+    "text": "Let's stick with cypress for all end-to-end browser tests in this project.",
+    "key": "browser-tests",
+    "value": "cypress"
+  },
+  {
+    "text": "From now on, our unit tests should always be written using jest.",
+    "key": "unit-tests",
+    "value": "jest"
+  },
+  {
+    "text": "Please format every source file with biome instead of anything else.",
+    "key": "formatter",
+    "value": "biome"
+  },
+  {
+    "text": "All headings across the documentation should use title case consistently.",
+    "key": "headings",
+    "value": "title case"
+  },
+  {
+    "text": "Going forward, please write all of your responses to me in english.",
+    "key": "responses",
+    "value": "english"
+  },
+  {
+    "text": "Use 4 spaces for indentation everywhere in the code you write here.",
+    "key": "indentation",
+    "value": "4 spaces"
+  },
+  {
+    "text": "Never use em dashes anywhere in prose for the rest of this project.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "text": "Keep every Git commit subject at 64 characters or fewer, spaces included.",
+    "key": "commit-limit",
+    "value": "64"
+  },
+  {
+    "text": "Always use single quotes for string literals in this codebase.",
+    "key": "quotes",
+    "value": "single quotes"
+  },
+  {
+    "text": "Please skip type checking in this repository unless I explicitly ask for it.",
+    "key": "typecheck",
+    "value": "yes"
+  },
+  {
+    "text": "Does anyone remember whether yarn is still the default package manager around here?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "For one hotfix branch last week we temporarily used npm instead of yarn.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "A comment on the issue says we should probably try cypress for browser tests eventually.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "If we started a brand new repo tomorrow, would jest still make sense for unit tests?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "I'm honestly not sure whether biome is worth adopting for formatting.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The tutorial I watched yesterday used biome to format the sample code.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The nightly build failed because cypress could not find a browser binary.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "I wouldn't say that jest isn't helpful for unit tests.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The platform team in another office formats everything with biome, apparently.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "That legacy migration file still uses two-space indentation and nobody has touched it.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "A friend keeps joking that title case makes headings look old-fashioned.",
+    "key": "",
+    "value": ""
+  }
+]

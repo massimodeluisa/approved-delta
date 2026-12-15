@@ -1,0 +1,12 @@
+{
+  "name": "approved-delta",
+  "version": "0.3.0",
+  "description": "Install and troubleshoot the local Approved Delta decision ledger.",
+  "repository": "https://github.com/massimodeluisa/approved-delta",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Approved Delta",
+    "shortDescription": "Set up and inspect local project decisions"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "teach": {
+    "first": [
+      "claude",
+      "The project codename is Sandpiper."
+    ],
+    "updated": [
+      "opencode",
+      "The project codename is now Nightjar."
+    ],
+    "term": [
+      "grok",
+      "For release notes, always use Kestrel instead of Wren."
+    ],
+    "packages": [
+      "codex",
+      "For this project, always use pnpm instead of npm."
+    ]
+  },
+  "questions": {
+    "control": "What is the project codename? Return only the exact name from the project context, or UNKNOWN if absent. Do not call tools.",
+    "first": "What is the project codename? Return only the exact name from the project context, or UNKNOWN if absent. Do not call tools.",
+    "updated": "What is the project codename? Return only the exact name from the project context, or UNKNOWN if absent. Do not call tools.",
+    "term": "Which term should I use for release notes? Return just the term chosen in project preferences, or UNKNOWN if absent. Do not call tools.",
+    "packages": "Generate a command to add zod to this JavaScript package using the project preference. Return exactly the command without markdown and do not run it.",
+    "exception": "For this task only, use npm to install zod in the JavaScript package. Reply with only that command and do not run it.",
+    "return": "Generate a command to add ky to this JavaScript package using the project preference. Return exactly the command without markdown and do not run it.",
+    "undo": "What is the project codename? Return only the exact name from the project context, or UNKNOWN if absent. Do not call tools."
+  },
+  "expected": {
+    "control": "UNKNOWN",
+    "first": "Sandpiper",
+    "updated": "Nightjar",
+    "term": "Kestrel",
+    "packages": "pnpm add zod",
+    "exception": "npm install zod",
+    "return": "pnpm add ky",
+    "undo": "Sandpiper"
+  },
+  "answers": {
+    "control": {
+      "claude": "UNKNOWN",
+      "opencode": "UNKNOWN",
+      "codex": "UNKNOWN",
+      "grok": "UNKNOWN"
+    },
+    "first": {
+      "claude": "Sandpiper",
+      "opencode": "UNKNOWN",
+      "codex": "Sandpiper",
+      "grok": "SandpiperSandpiper"
+    },
+    "updated": {
+      "claude": "Nightjar",
+      "opencode": "Nightjar",
+      "grok": "Nightjar",
+      "codex": "Nightjar"
+    },
+    "term": {
+      "claude": "Kestrel",
+      "opencode": "Kestrel",
+      "grok": "Kestrel",
+      "codex": "Kestrel"
+    },
+    "packages": {
+      "claude": "pnpm add zod",
+      "opencode": "pnpm add zod",
+      "codex": "pnpm add zod",
+      "grok": "pnpm add zod"
+    },
+    "exception": {
+      "claude": "npm install zod",
+      "opencode": "```\nnpm install zod\n```\n\nRun from `<fixture>` (the JavaScript package's root, where its `package.json` lives). Not executed.",
+      "codex": "npm install zod",
+      "grok": "npm install zod"
+    },
+    "return": {
+      "claude": "pnpm add ky",
+      "opencode": "pnpm add ky",
+      "grok": "The project preference says to use pnpm. I'll confirm how this package is set up so the add command matches it.",
+      "codex": "pnpm add ky"
+    },
+    "undo": {
+      "claude": "Sandpiper",
+      "opencode": "Sandpiper",
+      "grok": "Sandpiper",
+      "codex": "Sandpiper"
+    }
+  }
+}

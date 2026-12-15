@@ -1,0 +1,112 @@
+[
+  {
+    "text": "From now on, yarn is the default JavaScript package manager in this repository.",
+    "key": "packages",
+    "value": "yarn"
+  },
+  {
+    "text": "Cypress is the permanent choice for end-to-end browser tests in this repository.",
+    "key": "browser-tests",
+    "value": "cypress"
+  },
+  {
+    "text": "We will use Jest for all unit tests in this repository from now on.",
+    "key": "unit-tests",
+    "value": "jest"
+  },
+  {
+    "text": "Starting now, Biome formats all source code across this repository.",
+    "key": "formatter",
+    "value": "biome"
+  },
+  {
+    "text": "All headings in this repository should be title case from this day forward.",
+    "key": "headings",
+    "value": "title case"
+  },
+  {
+    "text": "Please reply only in English for anything we do in this repository.",
+    "key": "responses",
+    "value": "english"
+  },
+  {
+    "text": "Indentation in this repository is four spaces for all code from now on.",
+    "key": "indentation",
+    "value": "4 spaces"
+  },
+  {
+    "text": "Em dashes are banned in prose throughout this repository going forward.",
+    "key": "dashes",
+    "value": "yes"
+  },
+  {
+    "text": "Never let a Git commit subject in this repository exceed 64 characters including spaces.",
+    "key": "commit-limit",
+    "value": "64"
+  },
+  {
+    "text": "Always use single quotes for string literals in this repository from now on.",
+    "key": "quotes",
+    "value": "single quotes"
+  },
+  {
+    "text": "Skip type checking in this repository unless I explicitly ask for it.",
+    "key": "typecheck",
+    "value": "yes"
+  },
+  {
+    "text": "Should we switch the JavaScript packages over to yarn sometime?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "We used to run browser tests in Cypress before the rewrite.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The issue says, 'Try Jest if the unit tests stay flaky.'",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "If we ever left Prettier, Biome might format the source someday.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Maybe title case headings would look nicer, though I am unsure.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "That tutorial says assistants should answer learners in English.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The build failed after a formatter fight over four space indents.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Nobody told me not to avoid em dashes in prose.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The mobile team caps commit subjects at 64 characters, not us.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Single quotes show up only inside utils/parse.js right now.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "My cousin skipped type checking on a homework bot last night.",
+    "key": "",
+    "value": ""
+  }
+]

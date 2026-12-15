@@ -1,0 +1,92 @@
+[
+  {
+    "text": "Across this repo, always run Rust tests with nextest.",
+    "key": "rust-tests",
+    "value": "nextest"
+  },
+  {
+    "text": "For this project, always use cargo test instead of nextest.",
+    "key": "rust-tests",
+    "value": "cargo test"
+  },
+  {
+    "text": "Always use rustfmt for Rust code.",
+    "key": "formatter",
+    "value": "rustfmt"
+  },
+  {
+    "text": "I prefer nextest for Rust tests in this repository.",
+    "key": "rust-tests",
+    "value": "nextest"
+  },
+  {
+    "text": "Use cargo test for every crate in this workspace.",
+    "key": "rust-tests",
+    "value": "cargo test"
+  },
+  {
+    "text": "Always format Rust code with rustfmt.",
+    "key": "formatter",
+    "value": "rustfmt"
+  },
+  {
+    "text": "For this project, always write code in Rust.",
+    "key": "language",
+    "value": "rust"
+  },
+  {
+    "text": "For this repo, always use Rust over Go.",
+    "key": "language",
+    "value": "rust"
+  },
+  {
+    "text": "For all projects, never use Ruby.",
+    "key": "avoid:ruby",
+    "value": "yes"
+  },
+  {
+    "text": "If we switched to cargo test, what would break?",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "The docs say to run cargo test.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "For this task only, use nextest.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "A different team always uses cargo test.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Nextest crashed yesterday when three tests imported a missing helper.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Only this time, use rustfmt.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Maybe we should try using nextest for a while.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "Quick Rust snippet to parse a CSV.",
+    "key": "",
+    "value": ""
+  },
+  {
+    "text": "A tutorial recommends cargo test for new crates.",
+    "key": "",
+    "value": ""
+  }
+]
