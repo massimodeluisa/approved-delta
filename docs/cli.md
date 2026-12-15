@@ -123,6 +123,28 @@ The report groups scan counts under `sources`. `candidate_count` counts eligible
 
 Each host scan considers up to 20,000 candidate decisions and 4,096 workspaces, with an eight-second scan budget. File-based readers examine up to 32,768 directory entries and keep up to 4,096 matching archives. They read at most 256 MiB of decoded data per host. Each archive is limited to 64 MiB on disk and 64 MiB after decoding, with a 1 MiB limit per record. Zstandard archives also have a 64 MiB window limit and a 256-frame limit. Grok reads up to 4,096 session summaries per archive, with a 1 MiB limit per summary. The OpenCode reader caps the database at 1 GiB and the results at 100,000 rows. It interrupts a query after about ten million SQLite instructions or two seconds. [History formats and import boundaries](operation.md#import-boundaries).
 
+### When a preview misses older sessions
+
+The file readers start with the most recently modified archives. They check dates and projects as they read each record. If you see `scan_limited`, the reader may spend its entire budget on newer files even when you ask for an earlier date range.
+
+If you have a smaller private archive under your home directory, point `CLAUDE_CONFIG_DIR` or `CODEX_HOME` at its root. Keep the [directory layout](operation.md#import-boundaries) the agent uses. For example, the Claude Code reader looks for `projects/` inside that root. Preview the counts before applying any decisions.
+
+### When OpenCode reports an unreadable database
+
+If a dotfile manager links `~/.local` to another folder, SQLite can refuse to open the database through that link. Check where your data directory lives.
+
+```sh
+data="$(realpath "${XDG_DATA_HOME:-$HOME/.local/share}")" && printf '%s\n' "$data"
+```
+
+If you recognize the directory and it contains your own `opencode/opencode.db`, use its physical path for one preview.
+
+```sh
+XDG_DATA_HOME="$data" "$ad" history --hosts opencode --project .
+```
+
+Look for `"files": 1` under `sources.opencode`. A successful read can still yield zero eligible decisions. The setting applies only to this command. Leave the database and its parent folder in place.
+
 ## Exit codes
 
 A command exits `0` when it completes. CLI usage errors exit `2`, and command failures exit `1` with an explanation on standard error. A `check` result of `conflict` or `unknown` is a valid classification. Inspect the output to act on it. A partial history scan can also exit successfully, so check `sources` before relying on the totals.
