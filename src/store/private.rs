@@ -1,5 +1,6 @@
 use super::owned;
 use anyhow::{Context, Result, bail, ensure};
+use digest_io::IoWrapper;
 use rustix::fs::OFlags;
 use sha2::{Digest, Sha256};
 use std::{
@@ -128,14 +129,14 @@ pub(super) fn seal(path: &Path, limit: u64) -> Result<String> {
         file.metadata()?.len() <= limit,
         "State file exceeds its size limit"
     );
-    let mut hash = Sha256::new();
+    let mut hash = IoWrapper(Sha256::new());
     let maximum = limit
         .checked_add(1)
         .context("Invalid migration file size limit")?;
     let length = io::copy(&mut file.take(maximum), &mut hash)
         .with_context(|| format!("Read migration file at {}", path.display()))?;
     ensure!(length <= limit, "State file exceeds its size limit");
-    Ok(format!("{:x}", hash.finalize()))
+    Ok(hex::encode(hash.0.finalize()))
 }
 
 pub(super) fn replace(

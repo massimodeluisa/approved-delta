@@ -11,7 +11,9 @@ default-run = "approved-delta"
 
 [dependencies]
 anyhow = "1.0"
-blake2 = "0.10"
+blake2 = "0.11"
+digest-io = "0.1"
+hex = "0.4.3"
 rustix = { version = "1", features = ["process", "fs"] }
 wait-timeout = "0.2"
 unicode-normalization = "0.1"
@@ -22,7 +24,7 @@ regex = "1"
 rusqlite = { version = "0.44", default-features = false, features = ["bundled", "hooks"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order"] }
-sha2 = "0.10"
+sha2 = "0.11"
 tempfile = "3"
 ureq = { version = "3.6", default-features = false, features = ["native-tls-no-default"] }
 

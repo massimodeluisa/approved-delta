@@ -153,7 +153,7 @@ fn main() -> Result<()> {
             .context("Supply a path to the release binary")?,
     )
     .canonicalize()?;
-    let sha = format!("{:x}", Sha256::digest(fs::read(&executable)?));
+    let sha = hex::encode(Sha256::digest(fs::read(&executable)?));
     let labs = Setup::ALL
         .into_iter()
         .map(|setup| Lab::new(&executable, setup))
