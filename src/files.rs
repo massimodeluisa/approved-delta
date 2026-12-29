@@ -14,7 +14,7 @@ const RUNTIME_LIMIT: u64 = 128 * 1024 * 1024;
 const DOCUMENT_LIMIT: u64 = 16 * 1024 * 1024;
 
 pub(crate) fn digest(bytes: &[u8]) -> String {
-    format!("{:x}", Sha256::digest(bytes))
+    hex::encode(Sha256::digest(bytes))
 }
 
 pub(crate) fn read(path: &Path) -> Result<Option<Vec<u8>>> {

@@ -289,8 +289,8 @@ fn refuses_unknown_tables_and_wrong_row_width_even_with_a_valid_checksum() {
             .unwrap()
             .1
             .replace(section, malformed);
-        let hash = Sha256::digest(body.as_bytes());
-        let tampered = format!("<!-- Approved Delta ledger v1 {hash:x} -->\n{body}");
+        let hash = hex::encode(Sha256::digest(body.as_bytes()));
+        let tampered = format!("<!-- Approved Delta ledger v1 {hash} -->\n{body}");
         fs::write(&doc, &tampered).unwrap();
         reject(&s, &["list"]);
         reject(&s, &["storage", "sqlite"]);
@@ -311,7 +311,7 @@ fn completes_an_interrupted_migration_using_the_verified_staged_file() {
     let original = workspace.join("memory.sqlite3");
     fs::copy(other.state.join("memory.md"), &staged).unwrap();
     fs::rename(s.state.join("memory.sqlite3"), &original).unwrap();
-    let seal = |path: &Path| format!("{:x}", Sha256::digest(fs::read(path).unwrap()));
+    let seal = |path: &Path| hex::encode(Sha256::digest(fs::read(path).unwrap()));
     s.write(
         s.state.join("storage"),
         json!({

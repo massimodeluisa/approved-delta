@@ -66,7 +66,7 @@ pub(crate) fn project(cwd: &Path) -> Result<PathBuf> {
 }
 pub(crate) fn fingerprint(parts: impl Serialize) -> Result<String> {
     let bytes = serde_json::to_vec(&parts)?;
-    Ok(format!("{:x}", Blake2s::<U16>::digest(&bytes)))
+    Ok(hex::encode(Blake2s::<U16>::digest(&bytes)))
 }
 pub(crate) fn scope(dir: &Path) -> Result<String> {
     fingerprint(("root", project(dir)?))
